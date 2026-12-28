@@ -53,3 +53,8 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+*.db
+*.exe
+__pycache__/
+build/
